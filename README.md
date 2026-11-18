@@ -1,6 +1,7 @@
 # FlashREINFORCE
 
-[![Paper](https://img.shields.io/badge/Paper-b31b1b.svg)](./FlashREINFORCE.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.18627-b31b1b.svg)](https://arxiv.org/abs/2611.18627)
+[![Paper](https://img.shields.io/badge/Paper-PDF-lightgrey.svg)](./FlashREINFORCE.pdf)
 [![Website](https://img.shields.io/badge/Project-Website-blue)](https://yifanzhang-pro.github.io/FlashREINFORCE/)
 [![Code](https://img.shields.io/badge/Code-NVIDIA--NeMo%2Flabs--molt-76B900)](https://github.com/NVIDIA-NeMo/labs-molt)
 [![License](https://img.shields.io/badge/License-Apache%202.0-yellow.svg)](./LICENSE)
@@ -15,7 +16,7 @@
 **Affiliation:** NVIDIA  
 **Date:** September 2026
 
-[[Paper](./FlashREINFORCE.pdf)] [[Project Website](https://yifanzhang-pro.github.io/FlashREINFORCE/)] [[Code](https://github.com/NVIDIA-NeMo/labs-molt)]
+[[arXiv](https://arxiv.org/abs/2611.18627)] [[Paper](./FlashREINFORCE.pdf)] [[Project Website](https://yifanzhang-pro.github.io/FlashREINFORCE/)] [[Code](https://github.com/NVIDIA-NeMo/labs-molt)]
 
 ## Code and quick start
 
@@ -150,7 +151,8 @@ These experiments span mathematical reasoning, multi-turn tool use, and interact
 
 ## Resources
 
-- [Paper](./FlashREINFORCE.pdf)
+- [arXiv:2611.18627](https://arxiv.org/abs/2611.18627)
+- [Paper PDF](./FlashREINFORCE.pdf)
 - [Project website](https://yifanzhang-pro.github.io/FlashREINFORCE/)
 - [Code: NVIDIA-NeMo/labs-molt](https://github.com/NVIDIA-NeMo/labs-molt)
 
@@ -160,8 +162,9 @@ These experiments span mathematical reasoning, multi-turn tool use, and interact
 @article{hu2026flashreinforce,
   title   = {FlashREINFORCE: Critic-Free Single-Rollout Asynchronous RL for Agentic Language Models},
   author  = {Hu, Jian and Zhang, Yifan and Zhang, Hao and Xu, Binfeng and Zhang, Shaokun and Peng, Hongqing and Yu, Zhiding and Molchanov, Pavlo and Kautz, Jan and Dong, Yi},
+  journal = {arXiv preprint arXiv:2611.18627},
   year    = {2026},
-  url     = {https://github.com/yifanzhang-pro/FlashREINFORCE}
+  url     = {https://arxiv.org/abs/2611.18627}
 }
 ```
 
